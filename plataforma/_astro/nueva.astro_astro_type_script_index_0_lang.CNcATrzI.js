@@ -1,0 +1,1 @@
+import{t as e}from"./reducir-foto.Bn9L6YvF.js";e(document.querySelector(`#foto`),document.querySelector(`form.formulario-portal button[type="submit"]`));

@@ -1,0 +1,1 @@
+import{t as e}from"./reducir-foto.Bn9L6YvF.js";e(document.querySelector(`#foto-escribir`),document.querySelector(`#escribir button[type="submit"]`));
